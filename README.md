@@ -37,14 +37,14 @@ Built on a fused **DirectML FP16 v11.26** optical-flow pipeline, it renders **4�
 
 ## Visual Comparisons (Real After Effects Renders)
 
-### 1. Live Action — 24fps Original vs Laminar Speed 60fps (Birds in Flight)
+### 1. Live Action — Without Laminar (Choppy) vs Laminar Speed 60fps (Birds in Flight)
 <p align="center">
-  <img src="assets/compare-birds.webp" alt="Original 24fps vs Laminar Speed 60fps Birds in Flight" width="100%" />
+  <img src="assets/compare-birds.webp" alt="Without Laminar Choppy vs Laminar Speed 60fps Birds in Flight" width="100%" />
 </p>
 
-### 2. Live Action — Track Racing Slow-Motion Pass
+### 2. Live Action — Original 1x Speed vs Laminar Speed Slow-Motion (Track Racing)
 <p align="center">
-  <img src="assets/compare-racing.webp" alt="Original Footage vs Laminar Speed 60fps Track Racing" width="100%" />
+  <img src="assets/compare-racing.webp" alt="Original 1x Speed vs Laminar Speed Slow-Motion Track Racing" width="100%" />
 </p>
 
 ### 3. Fast Motion / Lineart — Twixtor ($329) vs Laminar Speed v4.4 (Free)
