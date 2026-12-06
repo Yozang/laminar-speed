@@ -14,9 +14,9 @@ Before running the installer on Windows, you can verify its SHA-256 hash using P
 Get-FileHash .\Laminar_Speed_v4.4_Setup.exe -Algorithm SHA256
 ```
 
-**Expected SHA-256 for `Laminar_Speed_v4.4_Setup.exe` (`13,485,617 bytes`):**
+**Expected SHA-256 for `Laminar_Speed_v4.4_Setup.exe` (`13,487,488 bytes`):**
 ```text
-22888E4B055EA252D7FC857A98D29CE66B55CBF7BE49AFAE2D3F40EADCAED0A0
+CF6299971B261D91919FDBABB2F9D57A62C7C02E553214637AAA79DB01FD359C
 ```
 
 ## Windows SmartScreen Note
