@@ -4,7 +4,7 @@
 
 Only download **Laminar Speed** binaries from official Laminar Labs distribution channels:
 - **GitHub Releases:** `https://github.com/Yozang/laminar-speed/releases`
-- **Official Studio Website:** `https://laminarfx.com/speed.html`
+- **Official Studio Website:** `https://laminarfx.com/speed`
 
 ## Verifying Installer Integrity (SHA-256)
 

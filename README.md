@@ -19,7 +19,7 @@
   <h3>
     <a href="https://github.com/Yozang/laminar-speed/releases/latest">Download v4.4 Installer (12.86 MB .exe — Direct, No Login)</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
-    <a href="https://laminarfx.com/speed.html#benchmarks">Interactive 60fps Curtain Demo</a>
+    <a href="https://laminarfx.com/speed#benchmarks">Interactive 60fps Curtain Demo</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
     <a href="https://github.com/Yozang/laminar-speed/issues/new/choose">Report Bug / Share Feedback</a>
   </h3>
@@ -53,7 +53,7 @@ Notice the edge preservation around fast-moving contours and collar lines withou
   <img src="assets/compare-anime.webp" alt="Twixtor vs Laminar Speed v4.4 Frame Comparison" width="100%" />
 </p>
 
-*Want to scrub frame-by-frame at `0.25x` with a draggable split curtain? Try the [live 60fps comparison player on laminarfx.com](https://laminarfx.com/speed.html#benchmarks).*
+*Want to scrub frame-by-frame at `0.25x` with a draggable split curtain? Try the [live 60fps comparison player on laminarfx.com](https://laminarfx.com/speed#benchmarks).*
 
 ---
 
@@ -136,8 +136,8 @@ If Laminar Speed saved you time (or $329 on Twixtor), consider giving this repo 
 
 ## Links & Community
 
-- **Official Website:** [laminarfx.com](https://laminarfx.com/)
-- **Interactive Benchmarks & Docs:** [laminarfx.com/speed.html](https://laminarfx.com/speed.html)
+- **Official Website:** [laminarfx.com](https://laminarfx.com)
+- **Interactive Benchmarks & Docs:** [laminarfx.com/speed](https://laminarfx.com/speed)
 - **Discord Community:** [discord.gg/E2Uf5mysYD](https://discord.gg/E2Uf5mysYD)
 - **YouTube:** [youtube.com/@lamilabs](https://youtube.com/@lamilabs)
 - **X (Twitter):** [x.com/lamilabs](https://x.com/lamilabs)
