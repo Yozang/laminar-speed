@@ -1,0 +1,149 @@
+<div align="center">
+  <a href="https://github.com/Yozang/laminar-speed/releases/latest">
+    <img src="assets/hero-banner.png" alt="Laminar Speed v4.4 — Free GPU Optical Flow & RSMB for Adobe After Effects" width="100%" />
+  </a>
+
+  <br /><br />
+
+  <a href="https://github.com/Yozang/laminar-speed/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Yozang/laminar-speed?style=for-the-badge&color=FFE600&labelColor=111110&label=Release" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/Yozang/laminar-speed/releases">
+    <img src="https://img.shields.io/github/downloads/Yozang/laminar-speed/total?style=for-the-badge&color=22C55E&labelColor=111110&label=Downloads" alt="Total Downloads" />
+  </a>
+  <img src="https://img.shields.io/badge/Price-100%25%20Free%20(Commercial%20OK)-FFE600?style=for-the-badge&labelColor=111110" alt="Free for Commercial Use" />
+  <img src="https://img.shields.io/badge/After%20Effects-CC%202020--2026-9999FF?style=for-the-badge&labelColor=111110" alt="Adobe After Effects CC 2020-2026" />
+  <img src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD%20%7C%20Intel%20Arc-0EA5E9?style=for-the-badge&labelColor=111110" alt="DirectML FP16 GPU" />
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-64748B?style=for-the-badge&labelColor=111110" alt="Windows 10/11 64-bit" />
+
+  <h3>
+    <a href="https://github.com/Yozang/laminar-speed/releases/latest">Download v4.4 Installer (12.86 MB .exe — Direct, No Login)</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="https://laminarfx.com/speed.html#benchmarks">Interactive 60fps Curtain Demo</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="https://github.com/Yozang/laminar-speed/issues/new/choose">Report Bug / Share Feedback</a>
+  </h3>
+</div>
+
+---
+
+**Laminar Speed v4.4** is a **100% free** native GPU optical-flow slow-motion and directional motion-blur (RSMB) plugin for **Adobe After Effects (CC 2020–2026)** on Windows 10/11.
+
+Built on a fused **DirectML FP16 v11.26** optical-flow pipeline, it renders **4–5x faster than Twixtor** and **2–3x faster than SpeedX**, runs locally on **NVIDIA RTX/GTX, AMD Radeon RX, and Intel Arc**, and ships as a single **12.86 MB** self-contained `.exe` installer with zero watermarks, zero subscriptions, and zero license keys.
+
+> **Direct GitHub Download — No Account Required:** Grab the installer straight from [GitHub Releases](https://github.com/Yozang/laminar-speed/releases/latest). Free for personal, YouTube, client, and commercial projects (see [LICENSE](LICENSE)).
+
+---
+
+## Visual Comparisons (Real After Effects Renders)
+
+### 1. Live Action — 24fps Original vs Laminar Speed 60fps (Birds in Flight)
+<p align="center">
+  <img src="assets/compare-birds.webp" alt="Original 24fps vs Laminar Speed 60fps Birds in Flight" width="100%" />
+</p>
+
+### 2. Live Action — Track Racing Slow-Motion Pass
+<p align="center">
+  <img src="assets/compare-racing.webp" alt="Original Footage vs Laminar Speed 60fps Track Racing" width="100%" />
+</p>
+
+### 3. Fast Motion / Lineart — Twixtor ($329) vs Laminar Speed v4.4 (Free)
+Notice the edge preservation around fast-moving contours and collar lines without classic pixel-block smearing:
+<p align="center">
+  <img src="assets/compare-anime.webp" alt="Twixtor vs Laminar Speed v4.4 Frame Comparison" width="100%" />
+</p>
+
+*Want to scrub frame-by-frame at `0.25x` with a draggable split curtain? Try the [live 60fps comparison player on laminarfx.com](https://laminarfx.com/speed.html#benchmarks).*
+
+---
+
+## Benchmark & Feature Comparison
+
+| Feature | **Laminar Speed v4.4** | Twixtor | SpeedX |
+| :--- | :---: | :---: | :---: |
+| **Price** | **Free ($0 · Commercial OK)** | $329.95 *(Pro $595)* | $99.99 |
+| **Render Throughput (1080p / 4K)** | **4–5x faster vs Twixtor** | Baseline | 2–3x slower |
+| **Optical Flow Pipeline** | **DirectML FP16 v11.26** | Classical Optical Flow | GPU Optical Flow |
+| **Built-in Directional RSMB** | **Included (single GPU pass)** | Separate ($109+) | Not included |
+| **Hard-Cut Detection** | **Automatic shot-cut guard** | Manual keyframing | Basic |
+| **Freeze-Frame Hold & 8x Slow-Mo** | **Included** | Warps on steep ramps | Supported |
+| **GPU Support** | **NVIDIA · AMD RX · Intel Arc** | CUDA / OpenCL | CUDA / DirectML |
+| **Watermarks / Subscriptions** | **None** | Paid license | Paid license |
+| **Installer** | **12.86 MB one-click `.exe`** | Separate suite | Manual setup |
+
+---
+
+## Core Capabilities
+
+- **DirectML FP16 v11.26 Optical Flow** — Runs natively across NVIDIA, AMD Radeon RX, and Intel Arc GPUs with low VRAM overhead and sharp foreground/background occlusion separation.
+- **Built-in Directional RSMB Motion Blur** — Physically grounded shutter motion blur calculated directly from the same GPU flow vectors, eliminating the need for a separate $109 motion-blur pass.
+- **Automatic Hard-Cut Detection** — Resets optical flow cleanly across montage cuts so Shot A never morphs or ghosts into Shot B.
+- **Flexible Time Control** — Switch cleanly between **Speed % Time Stretch**, keyframed **Manual Source Frame** Graph Editor curves, and **Freeze-Frame Hold** for choppy 12fps/24fps edits.
+- **100% Local & Offline** — Zero cloud rendering, zero telemetry, zero background launcher daemons.
+
+---
+
+## Quick Install (30 Seconds)
+
+1. **Download** [`Laminar_Speed_v4.4_Setup.exe`](https://github.com/Yozang/laminar-speed/releases/latest) *(12.86 MB, direct download)*.
+2. **Run & Click Install** — The setup wizard automatically detects all installed **Adobe After Effects CC 2020–2026** folders and installs the `.aex` plugin + bundled DirectML runtime cleanly.
+3. **Apply in After Effects** — Open **Effects / Laminar Labs / Laminar Speed** on your footage layer inside a **60 fps** composition *(disable legacy Frame Blending on the layer)*.
+
+### Binary Verification & Windows SmartScreen
+
+Because Laminar Labs is an independent studio, Windows SmartScreen may show an *"Unknown publisher"* warning on new releases until enough downloads establish reputation. You can verify the exact cryptographic checksum before running:
+
+```powershell
+Get-FileHash .\Laminar_Speed_v4.4_Setup.exe -Algorithm SHA256
+```
+
+| File | Size | SHA-256 |
+| :--- | :---: | :--- |
+| `Laminar_Speed_v4.4_Setup.exe` | `13,485,617 bytes` (`12.86 MB`) | `22888E4B055EA252D7FC857A98D29CE66B55CBF7BE49AFAE2D3F40EADCAED0A0` |
+
+See [SECURITY.md](SECURITY.md) for full verification details.
+
+---
+
+## System Requirements
+
+- **OS:** Windows 10 / Windows 11 (64-bit)
+- **Host:** Adobe After Effects CC 2020, 2021, 2022, 2023, 2024, 2025, or 2026
+- **GPU:** DirectX 12 capable GPU — **NVIDIA GTX/RTX** *(Studio Driver 550+)*, **AMD Radeon RX** *(Adrenalin 24.x+)*, or **Intel Arc**
+- **AE Setting:** `File / Project Settings / Video Rendering and Effects` set to **Mercury GPU Acceleration**
+
+---
+
+## Testing & Feedback (Help Shape v4.5+)
+
+We actively read every single report from After Effects editors testing Laminar Speed on real timelines. If you hit a GPU fallback, weird edge artifact, crash, or have a workflow request:
+
+- **[Report a Bug](https://github.com/Yozang/laminar-speed/issues/new?template=bug_report.md)** — Include your GPU model, After Effects version, clip resolution/FPS, and a screenshot if possible.
+- **[Request a Feature](https://github.com/Yozang/laminar-speed/issues/new?template=feature_request.md)** — Vote on Premiere Pro / DaVinci Resolve priority, new curve controls, or export presets.
+
+If Laminar Speed saved you time (or $329 on Twixtor), consider giving this repo a **Star** so more editors can discover it!
+
+---
+
+## Roadmap
+
+- [x] **v4.4** — DirectML FP16 v11.26, built-in directional RSMB, Hard-Cut Detection, Freeze-Frame Hold, one-click 12.86 MB installer (After Effects CC 2020–2026)
+- [ ] **v4.5** — Additional VRAM optimization for 4K 10-bit/16-bit timelines & expanded GPU telemetry HUD
+- [ ] **Premiere Pro** — Native GPU plugin port
+- [ ] **DaVinci Resolve** — OFX GPU plugin port
+
+---
+
+## Links & Community
+
+- **Official Website:** [laminarfx.com](https://laminarfx.com/)
+- **Interactive Benchmarks & Docs:** [laminarfx.com/speed.html](https://laminarfx.com/speed.html)
+- **Discord Community:** [discord.gg/E2Uf5mysYD](https://discord.gg/E2Uf5mysYD)
+- **YouTube:** [youtube.com/@lamilabs](https://youtube.com/@lamilabs)
+- **X (Twitter):** [x.com/lamilabs](https://x.com/lamilabs)
+- **Telegram:** [t.me/lamilabs](https://t.me/lamilabs)
+- **Support:** `support@laminarfx.com`
+
+---
+
+<sub>This repository distributes the official compiled freeware releases, documentation, and issue tracker for Laminar Speed. Source code is proprietary. See <a href="LICENSE">LICENSE</a>.</sub>
