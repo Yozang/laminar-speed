@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-64748B?style=for-the-badge&labelColor=111110" alt="Windows 10/11 64-bit" />
 
   <h3>
-    <a href="https://github.com/Yozang/laminar-speed/releases/latest">Download v4.4 Installer (12.86 MB .exe — Direct, No Login)</a>
+    <a href="https://github.com/Yozang/laminar-speed/releases/latest">Download v4.4 Installer (12.90 MB .exe — Direct, No Login)</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
     <a href="https://laminarfx.com/speed#benchmarks">Interactive 60fps Curtain Demo</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
@@ -29,7 +29,7 @@
 
 **Laminar Speed v4.4** is a **100% free** native GPU optical-flow slow-motion and directional motion-blur (RSMB) plugin for **Adobe After Effects (CC 2020–2026)** on Windows 10/11.
 
-Built on a fused **DirectML FP16 v11.26** optical-flow pipeline, it renders **4–5x faster than Twixtor** and **2–3x faster than SpeedX**, runs locally on **NVIDIA RTX/GTX, AMD Radeon RX, and Intel Arc**, and ships as a single **12.86 MB** self-contained `.exe` installer with zero watermarks, zero subscriptions, and zero license keys.
+Built on a fused **DirectML FP16 v11.26** optical-flow pipeline, it renders **4–5x faster than Twixtor** and **2–3x faster than SpeedX**, runs locally on **NVIDIA RTX/GTX, AMD Radeon RX, and Intel Arc**, and ships as a single **12.90 MB** self-contained `.exe` installer with zero watermarks, zero subscriptions, and zero license keys.
 
 > **Direct GitHub Download — No Account Required:** Grab the installer straight from [GitHub Releases](https://github.com/Yozang/laminar-speed/releases/latest). Free for personal, YouTube, client, and commercial projects (see [LICENSE](LICENSE)).
 
@@ -69,7 +69,7 @@ Notice the edge preservation around fast-moving contours and collar lines withou
 | **Freeze-Frame Hold & 8x Slow-Mo** | **Included** | Warps on steep ramps | Supported |
 | **GPU Support** | **NVIDIA · AMD RX · Intel Arc** | CUDA / OpenCL | CUDA / DirectML |
 | **Watermarks / Subscriptions** | **None** | Paid license | Paid license |
-| **Installer** | **12.86 MB one-click `.exe`** | Separate suite | Manual setup |
+| **Installer** | **12.90 MB one-click `.exe`** | Separate suite | Manual setup |
 
 ---
 
@@ -85,7 +85,7 @@ Notice the edge preservation around fast-moving contours and collar lines withou
 
 ## Quick Install (30 Seconds)
 
-1. **Download** [`Laminar_Speed_v4.4_Setup.exe`](https://github.com/Yozang/laminar-speed/releases/latest) *(12.86 MB, direct download)*.
+1. **Download** [`Laminar_Speed_v4.4_Setup.exe`](https://github.com/Yozang/laminar-speed/releases/latest) *(12.90 MB, direct download)*.
 2. **Run & Click Install** — The setup wizard automatically detects all installed **Adobe After Effects CC 2020–2026** folders and installs the `.aex` plugin + bundled DirectML runtime cleanly.
 3. **Apply in After Effects** — Open **Effects / Laminar Labs / Laminar Speed** on your footage layer inside a **60 fps** composition *(disable legacy Frame Blending on the layer)*.
 
@@ -99,7 +99,7 @@ Get-FileHash .\Laminar_Speed_v4.4_Setup.exe -Algorithm SHA256
 
 | File | Size | SHA-256 |
 | :--- | :---: | :--- |
-| `Laminar_Speed_v4.4_Setup.exe` | `13,487,488 bytes` (`12.86 MB`) | `CF6299971B261D91919FDBABB2F9D57A62C7C02E553214637AAA79DB01FD359C` |
+| `Laminar_Speed_v4.4_Setup.exe` | `13,522,492 bytes` (`12.90 MB`) | `73311CFF3F0DB61A3DC8FBE41A4FE4B9386096818A7266CA5849EA8397DCABFD` |
 
 See [SECURITY.md](SECURITY.md) for full verification details.
 
@@ -127,7 +127,7 @@ If Laminar Speed saved you time (or $329 on Twixtor), consider giving this repo 
 
 ## Roadmap
 
-- [x] **v4.4** — DirectML FP16 v11.26, built-in directional RSMB, Hard-Cut Detection, Freeze-Frame Hold, one-click 12.86 MB installer (After Effects CC 2020–2026)
+- [x] **v4.4** — DirectML FP16 v11.26, built-in directional RSMB, Hard-Cut Detection, Freeze-Frame Hold, one-click 12.90 MB installer (After Effects CC 2020–2026)
 - [ ] **v4.5** — Additional VRAM optimization for 4K 10-bit/16-bit timelines & expanded GPU telemetry HUD
 - [ ] **Premiere Pro** — Native GPU plugin port
 - [ ] **DaVinci Resolve** — OFX GPU plugin port
