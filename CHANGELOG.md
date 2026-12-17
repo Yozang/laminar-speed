@@ -4,6 +4,12 @@ All notable releases of **Laminar Speed** for Adobe After Effects (Windows 10/11
 
 ---
 
+## [v4.6] — Stability & Compatibility Update
+- **Precomp & Timecode Fix:** Fixed a blank/white screen bug on offset and negative-timecode precomps (including `uwu2x Pro` workflows).
+- **CPU Compatibility:** Fixed a crash on older CPUs without AVX2 support (e.g., Intel 2nd/3rd gen, older Xeon/AMD).
+- **SmartFX & Diagnostics:** Improved SmartFX frame-handling stability and diagnostic logging.
+- **Installer:** Self-contained **12.91 MB** (`13,537,567 bytes`) one-click Windows `.exe` setup (`Laminar_Speed_v4.6_Setup.exe`).
+
 ## [v4.4] — Flagship Free Release
 - **Engine:** Upgraded to **DirectML FP16 v11.26** optical flow pipeline (4–5x faster than Twixtor, 2–3x faster than SpeedX on identical 1080p/4K timelines).
 - **Installer:** Self-contained **12.90 MB** one-click Windows `.exe` setup with bundled GPU runtimes and automatic After Effects CC 2020–2026 detection.
