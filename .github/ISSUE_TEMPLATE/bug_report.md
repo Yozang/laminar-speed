@@ -6,7 +6,7 @@ labels: bug
 ---
 
 ### Environment
-- **Laminar Speed version:** v4.6
+- **Laminar Speed version:** v4.7
 - **Adobe After Effects version:** *(e.g. AE 2024 / 2025 / 2026)*
 - **Windows version:** *(e.g. Windows 11 24H2)*
 - **GPU & Driver:** *(e.g. RTX 4070 / Driver 566.x, RX 7800 XT, Intel Arc A770)*

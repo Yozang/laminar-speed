@@ -11,12 +11,12 @@ Only download **Laminar Speed** binaries from official Laminar Labs distribution
 Before running the installer on Windows, you can verify its SHA-256 hash using PowerShell:
 
 ```powershell
-Get-FileHash .\Laminar_Speed_v4.6_Setup.exe -Algorithm SHA256
+Get-FileHash .\Laminar_Speed_v4.7_Setup.exe -Algorithm SHA256
 ```
 
-**Expected SHA-256 for `Laminar_Speed_v4.6_Setup.exe` (`13,537,541 bytes`):**
+**Expected SHA-256 for `Laminar_Speed_v4.7_Setup.exe` (`13,537,899 bytes`):**
 ```text
-C06D64924F0F7157B75FACAF41534D6BB429999CC1DD81D3727864ABD8457D6E
+F470892FF04FA655CF14994DA7CA1E2D52DE6DE04F4B494253DEFE2065ACDC1D
 ```
 
 ## Windows SmartScreen Note

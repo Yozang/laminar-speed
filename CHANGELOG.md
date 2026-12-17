@@ -4,6 +4,10 @@ All notable releases of **Laminar Speed** for Adobe After Effects (Windows 10/11
 
 ---
 
+## [v4.7] — After Effects 2024–2025 Startup Fix
+- **Startup Stability:** Fixed a startup crash on After Effects 2024–2025 during initial plugin scanning.
+- **Installer:** Self-contained **12.91 MB** (`13,537,899 bytes`) one-click Windows `.exe` setup (`Laminar_Speed_v4.7_Setup.exe`).
+
 ## [v4.6] — Stability & Compatibility Update
 - **Precomp & Timecode Fix:** Fixed a blank/white screen bug on offset and negative-timecode precomps (including `uwu2x Pro` workflows).
 - **CPU Compatibility:** Fixed a crash on older CPUs without AVX2 support (e.g., Intel 2nd/3rd gen, older Xeon/AMD).
