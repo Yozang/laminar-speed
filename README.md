@@ -104,7 +104,7 @@ Get-FileHash .\Laminar_Speed_v4.6_Setup.exe -Algorithm SHA256
 
 | File | Size | SHA-256 |
 | :--- | :---: | :--- |
-| `Laminar_Speed_v4.6_Setup.exe` | `13,537,567 bytes` (`12.91 MB`) | `C364A8981E166E8FF115F5FE2B6B593831269E71A5548486A8BC284980924B5B` |
+| `Laminar_Speed_v4.6_Setup.exe` | `13,537,541 bytes` (`12.91 MB`) | `C06D64924F0F7157B75FACAF41534D6BB429999CC1DD81D3727864ABD8457D6E` |
 
 See [SECURITY.md](SECURITY.md) for full verification details.
 
