@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/github/downloads/Yozang/laminar-speed/total?style=for-the-badge&color=22C55E&labelColor=111110&label=Downloads" alt="Total Downloads" />
   </a>
   <img src="https://img.shields.io/badge/Price-100%25%20Free%20(Commercial%20OK)-FFE600?style=for-the-badge&labelColor=111110" alt="Free for Commercial Use" />
-  <img src="https://img.shields.io/badge/After%20Effects-CC%202020--2026-9999FF?style=for-the-badge&labelColor=111110" alt="Adobe After Effects CC 2020-2026" />
+  <img src="https://img.shields.io/badge/After%20Effects-CC%202020--2027-9999FF?style=for-the-badge&labelColor=111110" alt="Adobe After Effects CC 2020-2027" />
   <img src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD%20%7C%20Intel%20Arc-0EA5E9?style=for-the-badge&labelColor=111110" alt="DirectML FP16 GPU" />
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-64748B?style=for-the-badge&labelColor=111110" alt="Windows 10/11 64-bit" />
 
@@ -27,7 +27,7 @@
 
 ---
 
-**Laminar Speed v4.7.1** is a **100% free** native GPU optical-flow slow-motion and directional motion-blur (RSMB) plugin for **Adobe After Effects (CC 2020–2026)** on Windows 10/11.
+**Laminar Speed v4.7.1** is a **100% free** native GPU optical-flow slow-motion and directional motion-blur (RSMB) plugin for **Adobe After Effects (CC 2020–2027)** on Windows 10/11.
 
 Built on a fused **DirectML FP16 v11.26** optical-flow pipeline, it renders **4–5x faster than Twixtor** and **2–3x faster than SpeedX**, runs locally on **NVIDIA RTX/GTX, AMD Radeon RX, and Intel Arc**, and ships as a single **12.92 MB** self-contained `.exe` installer with zero watermarks, zero subscriptions, and zero license keys.
 
@@ -90,7 +90,7 @@ Notice the edge preservation around fast-moving contours and collar lines withou
 ## Quick Install (30 Seconds)
 
 1. **Download** [`Laminar_Speed_v4.7.1_Setup.exe`](https://github.com/Yozang/laminar-speed/releases/latest) *(12.92 MB, direct download)*.
-2. **Run & Click Install** — The setup wizard automatically detects all installed **Adobe After Effects CC 2020–2026** folders and installs the `.aex` plugin + bundled DirectML runtime cleanly.
+2. **Run & Click Install** — The setup wizard automatically detects all installed **Adobe After Effects CC 2020–2027** folders and installs the `.aex` plugin + bundled DirectML runtime cleanly.
 3. **Apply in After Effects** — Open **Effects / Laminar Labs / Laminar Speed** on your footage layer inside a **60 fps** composition *(disable legacy Frame Blending on the layer)*.
 
 ### Binary Verification & Windows SmartScreen
@@ -112,7 +112,7 @@ See [SECURITY.md](SECURITY.md) for full verification details.
 ## System Requirements
 
 - **OS:** Windows 10 / Windows 11 (64-bit)
-- **Host:** Adobe After Effects CC 2020, 2021, 2022, 2023, 2024, 2025, or 2026
+- **Host:** Adobe After Effects CC 2020, 2021, 2022, 2023, 2024, 2025, 2026, or 2027
 - **GPU:** DirectX 12 capable GPU — **NVIDIA GTX/RTX** *(Studio Driver 550+)*, **AMD Radeon RX** *(Adrenalin 24.x+)*, or **Intel Arc**
 - **AE Setting:** `File / Project Settings / Video Rendering and Effects` set to **Mercury GPU Acceleration**
 
@@ -131,7 +131,7 @@ If Laminar Speed saved you time (or $329 on Twixtor), consider giving this repo 
 
 ## Roadmap
 
-- [x] **v4.4** — DirectML FP16 v11.26, built-in directional RSMB, Hard-Cut Detection, Freeze-Frame Hold, one-click installer (After Effects CC 2020–2026)
+- [x] **v4.4** — DirectML FP16 v11.26, built-in directional RSMB, Hard-Cut Detection, Freeze-Frame Hold, one-click installer (After Effects CC 2020–2027)
 - [x] **v4.6** — Fixed blank/white screen on offset & negative-timecode precomps (`uwu2x Pro` workflows), fixed crash on non-AVX2 CPUs, improved SmartFX frame-handling stability & diagnostic logging
 - [x] **v4.7** — Fixed startup crash on After Effects 2024–2025 during initial plugin scanning
 - [x] **v4.7.1** — Rebuilt Speed % (Time Stretch) mode with accurate keyframe & curve integration for smooth velocity edits (steep speed ramps, expressions, and split layers)
