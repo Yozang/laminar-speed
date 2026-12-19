@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-64748B?style=for-the-badge&labelColor=111110" alt="Windows 10/11 64-bit" />
 
   <h3>
-    <a href="https://github.com/Yozang/laminar-speed/releases/latest">Download v4.7.1 Installer (12.92 MB .exe — Direct, No Login)</a>
+    <a href="https://github.com/Yozang/laminar-speed/releases/latest">Download v4.7.1 Installer (13.97 MB .exe — Direct, No Login)</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
     <a href="https://laminarfx.com/speed#benchmarks">Interactive 60fps Curtain Demo</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
@@ -29,7 +29,7 @@
 
 **Laminar Speed v4.7.1** is a **100% free** native GPU optical-flow slow-motion and directional motion-blur (RSMB) plugin for **Adobe After Effects (CC 2020–2027)** on Windows 10/11.
 
-Built on a fused **DirectML FP16 v11.26** optical-flow pipeline, it renders **4–5x faster than Twixtor** and **2–3x faster than SpeedX**, runs locally on **NVIDIA RTX/GTX, AMD Radeon RX, and Intel Arc**, and ships as a single **12.92 MB** self-contained `.exe` installer with zero watermarks, zero subscriptions, and zero license keys.
+Built on a fused **DirectML FP16 v11.26** optical-flow pipeline, it renders **4–5x faster than Twixtor** and **2–3x faster than SpeedX**, runs locally on **NVIDIA RTX/GTX, AMD Radeon RX, and Intel Arc**, and ships as a single **13.97 MB** self-contained `.exe` installer with zero watermarks, zero subscriptions, and zero license keys.
 
 ### What's New in v4.7.1
 - Rebuilt Speed % (Time Stretch) mode with accurate keyframe & curve integration for smooth velocity edits (including steep speed ramps, expressions, and split layers).
@@ -73,7 +73,7 @@ Notice the edge preservation around fast-moving contours and collar lines withou
 | **Freeze-Frame Hold & 8x Slow-Mo** | **Included** | Warps on steep ramps | Supported |
 | **GPU Support** | **NVIDIA · AMD RX · Intel Arc** | CUDA / OpenCL | CUDA / DirectML |
 | **Watermarks / Subscriptions** | **None** | Paid license | Paid license |
-| **Installer** | **12.92 MB one-click `.exe`** | Separate suite | Manual setup |
+| **Installer** | **13.97 MB one-click `.exe`** | Separate suite | Manual setup |
 
 ---
 
@@ -89,7 +89,7 @@ Notice the edge preservation around fast-moving contours and collar lines withou
 
 ## Quick Install (30 Seconds)
 
-1. **Download** [`Laminar_Speed_v4.7.1_Setup.exe`](https://github.com/Yozang/laminar-speed/releases/latest) *(12.92 MB, direct download)*.
+1. **Download** [`Laminar_Speed_v4.7.1_Setup.exe`](https://github.com/Yozang/laminar-speed/releases/latest) *(13.97 MB, direct download)*.
 2. **Run & Click Install** — The setup wizard automatically detects all installed **Adobe After Effects CC 2020–2027** folders and installs the `.aex` plugin + bundled DirectML runtime cleanly.
 3. **Apply in After Effects** — Open **Effects / Laminar Labs / Laminar Speed** on your footage layer inside a **60 fps** composition *(disable legacy Frame Blending on the layer)*.
 
@@ -103,7 +103,7 @@ Get-FileHash .\Laminar_Speed_v4.7.1_Setup.exe -Algorithm SHA256
 
 | File | Size | SHA-256 |
 | :--- | :---: | :--- |
-| `Laminar_Speed_v4.7.1_Setup.exe` | `13,544,174 bytes` (`12.92 MB`) | `21FD948F249C27239FB61A1DE071D1F65D1F6F4625A997979B53EA58B2D95B09` |
+| `Laminar_Speed_v4.7.1_Setup.exe` | `14,653,559 bytes` (`13.97 MB`) | `436644A1A7691680EC62109977DBAB4B55CA2A93434F70A2481E87DDE133E22E` |
 
 See [SECURITY.md](SECURITY.md) for full verification details.
 

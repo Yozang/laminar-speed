@@ -6,7 +6,7 @@ All notable releases of **Laminar Speed** for Adobe After Effects (Windows 10/11
 
 ## [v4.7.1] — Rebuilt Speed % (Time Stretch) Engine
 - **Speed % & Velocity Curves:** Rebuilt Speed % (Time Stretch) mode with accurate keyframe & curve integration for smooth velocity edits (including steep speed ramps, expressions, and split layers).
-- **Installer:** Self-contained **12.92 MB** (`13,544,174 bytes`) one-click Windows `.exe` setup (`Laminar_Speed_v4.7.1_Setup.exe`).
+- **Installer:** Self-contained **13.97 MB** (`14,653,559 bytes`) one-click Windows `.exe` setup (`Laminar_Speed_v4.7.1_Setup.exe`).
 
 ## [v4.7] — After Effects 2024–2025 Startup Fix
 - **Startup Stability:** Fixed a startup crash on After Effects 2024–2025 during initial plugin scanning.
