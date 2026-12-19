@@ -8,24 +8,34 @@ Only download **Laminar Speed** binaries from official Laminar Labs distribution
 
 ## Verifying Installer Integrity (SHA-256)
 
-Before running the installer on Windows, you can verify its SHA-256 hash using PowerShell:
+Before running an installer, you can verify its cryptographic SHA-256 hash:
 
+### Windows (PowerShell)
 ```powershell
-Get-FileHash .\Laminar_Speed_v4.7.1_Setup.exe -Algorithm SHA256
+Get-FileHash .\Laminar_Speed_v4.7.2_Setup.exe -Algorithm SHA256
 ```
 
-**Expected SHA-256 for `Laminar_Speed_v4.7.1_Setup.exe` (`14,653,559 bytes`):**
+**Expected SHA-256 for `Laminar_Speed_v4.7.2_Setup.exe` (`14,656,024 bytes` / `13.98 MB`):**
 ```text
-436644A1A7691680EC62109977DBAB4B55CA2A93434F70A2481E87DDE133E22E
+0130123B7309FA3607D629D6A736CF64A23860CD787DC505CF8EB3DF9738D8EB
 ```
 
-## Windows SmartScreen Note
+### macOS (Terminal)
+```bash
+shasum -a 256 Laminar_Speed_v4.7.2_macOS_Universal.dmg
+```
 
-Independent Windows installers that do not yet carry an EV code-signing certificate or high download volume may trigger a standard Microsoft Defender SmartScreen prompt (*"Windows protected your PC"*).
+**Expected SHA-256 for `Laminar_Speed_v4.7.2_macOS_Universal.dmg` (`12,984,592 bytes` / `12.38 MB`):**
+```text
+74C68FA78FBAA14B7B2A47BF5E7BFE3C6B21E1A4842AB7FC9988F6568C32E95D
+```
 
-1. Verify the SHA-256 hash above matches your downloaded file.
-2. You are also welcome to inspect the installer on [VirusTotal](https://www.virustotal.com/) prior to installation.
-3. Click **More info** and choose **Run anyway** if you trust the verified release.
+## Windows SmartScreen & macOS Gatekeeper Notes
+
+Independent freeware installers that do not yet carry an EV code-signing certificate or Apple notarization may trigger a standard OS security prompt on first open:
+
+- **Windows SmartScreen:** Verify the SHA-256 hash above (or inspect on [VirusTotal](https://www.virustotal.com/)), then click **More info** → **Run anyway**.
+- **macOS Gatekeeper:** Verify the SHA-256 hash above, open the `.dmg`, right-click the `.pkg` installer and choose **Open** — or go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
 ## Privacy & Offline Execution
 

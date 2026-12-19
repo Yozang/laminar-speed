@@ -1,8 +1,16 @@
 # Changelog — Laminar Speed
 
-All notable releases of **Laminar Speed** for Adobe After Effects (Windows 10/11 x64).
+All notable releases of **Laminar Speed** for Adobe After Effects (Windows 10/11 x64 & macOS 12+ Universal).
 
 ---
+
+## [v4.7.2] — macOS Universal Launch & 3-Slot Multi-Resolution GPU Cache
+- **Native macOS Universal Release (`arm64` + `x86_64`):** Built on Apple Metal & MPSGraph FP16 with full parity to the Windows DirectML v11.26 engine, native `.dmg` installer (`12.38 MB`, `12,984,592 bytes`), and native macOS More Plugins hub.
+- **3-Slot Multi-Resolution GPU Session LRU Cache (Windows & macOS):** Keeps up to 3 active inference resolutions hot simultaneously on GPU (with tiny-thumbnail cascade preservation) so switching between main composition, Quarter/Half preview scales, and AE 64×64 effect thumbnails takes 0 ms with zero graph recompilation stalls.
+- **Native macOS Diagnostic Logs Viewer:** View, copy, and reveal live diagnostic logs directly inside the macOS More Plugins window.
+- **Installers:**
+  - Windows x64: `Laminar_Speed_v4.7.2_Setup.exe` (**13.98 MB**, `14,656,024 bytes`)
+  - macOS Universal: `Laminar_Speed_v4.7.2_macOS_Universal.dmg` (**12.38 MB**, `12,984,592 bytes`)
 
 ## [v4.7.1] — Rebuilt Speed % (Time Stretch) Engine
 - **Speed % & Velocity Curves:** Rebuilt Speed % (Time Stretch) mode with accurate keyframe & curve integration for smooth velocity edits (including steep speed ramps, expressions, and split layers).
