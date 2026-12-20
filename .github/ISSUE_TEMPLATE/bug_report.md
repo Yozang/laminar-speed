@@ -6,11 +6,11 @@ labels: bug
 ---
 
 ### Environment
-- **Laminar Speed version:** v4.7.1
+- **Laminar Speed version:** v4.7.2
 - **Adobe After Effects version:** *(e.g. AE 2024 / 2025 / 2026 / 2027)*
-- **Windows version:** *(e.g. Windows 11 24H2)*
-- **GPU & Driver:** *(e.g. RTX 4070 / Driver 566.x, RX 7800 XT, Intel Arc A770)*
-- **VRAM:** *(e.g. 8 GB / 12 GB)*
+- **OS:** *(e.g. Windows 11 24H2 or macOS 15 Sequoia)*
+- **GPU / Chip & Driver:** *(e.g. RTX 4070 / Driver 566.x, RX 7800 XT, Intel Arc A770, or Apple M3 Pro)*
+- **VRAM / Unified Memory:** *(e.g. 8 GB / 16 GB / 36 GB)*
 
 ### Composition & Footage
 - **Source resolution & FPS:** *(e.g. 1920x1080 @ 24fps, 4K @ 30fps)*
