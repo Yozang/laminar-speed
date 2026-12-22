@@ -21,7 +21,9 @@
     &nbsp;&nbsp;|&nbsp;&nbsp;
     <a href="https://github.com/Yozang/laminar-speed/releases/download/v4.7.2/Laminar_Speed_v4.7.2_macOS_Universal.dmg">macOS v4.7.2 (.dmg · 12.38 MB · NEW)</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
-    <a href="https://laminarfx.com/speed#benchmarks">Interactive 60fps Curtain Demo</a>
+    <a href="https://www.youtube.com/watch?v=wdWXKLdQXRM">Watch Official Tutorial (YouTube)</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="https://laminarfx.com/speed#benchmarks">Interactive 60fps Demo</a>
   </h3>
 </div>
 
