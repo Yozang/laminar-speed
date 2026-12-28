@@ -12,22 +12,22 @@ Before running an installer, you can verify its cryptographic SHA-256 hash:
 
 ### Windows (PowerShell)
 ```powershell
-Get-FileHash .\Laminar_Speed_v4.7.2_Setup.exe -Algorithm SHA256
+Get-FileHash .\Laminar_Speed_v5.0.2_Setup.exe -Algorithm SHA256
 ```
 
-**Expected SHA-256 for `Laminar_Speed_v4.7.2_Setup.exe` (`14,656,024 bytes` / `13.98 MB`):**
+**Expected SHA-256 for `Laminar_Speed_v5.0.2_Setup.exe` (`24,520,004 bytes` / `23.38 MB`):**
 ```text
-0130123B7309FA3607D629D6A736CF64A23860CD787DC505CF8EB3DF9738D8EB
+A87EB3338AB622AAE97BDE711295F5C16C45E7CECC9CBBF6E4B025DC37A3E6CD
 ```
 
 ### macOS (Terminal)
 ```bash
-shasum -a 256 Laminar_Speed_v4.7.2_macOS_Universal.dmg
+shasum -a 256 Laminar_Speed_v5.0.2_macOS_Universal.dmg
 ```
 
-**Expected SHA-256 for `Laminar_Speed_v4.7.2_macOS_Universal.dmg` (`12,984,592 bytes` / `12.38 MB`):**
+**Expected SHA-256 for `Laminar_Speed_v5.0.2_macOS_Universal.dmg` (`14,375,834 bytes` / `13.71 MB`):**
 ```text
-74C68FA78FBAA14B7B2A47BF5E7BFE3C6B21E1A4842AB7FC9988F6568C32E95D
+046BC1DD235A64359222E50507F0B9410FEACB2C2D9FE2AA9C8CFBDF6C52D395
 ```
 
 ## Windows SmartScreen & macOS Gatekeeper Notes
@@ -39,7 +39,7 @@ Independent freeware installers that do not yet carry an EV code-signing certifi
 
 ## Privacy & Offline Execution
 
-Laminar Speed runs **100% locally** on your GPU inside Adobe After Effects. It does not upload footage, does not require internet access during rendering, and does not install background services or launcher daemons.
+Laminar Speed runs **100% locally** on your GPU inside Adobe After Effects. It does not upload footage, does not require internet access during rendering, and does not install background services or launcher daemons. The optional Update indicator only performs a lightweight version check against `api.laminarfx.com/v1/updates` (and can be muted or disabled directly inside the plugin).
 
 ## Reporting Security Issues
 

@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/Yozang/laminar-speed/releases/latest">
-    <img src="assets/hero-banner.png" alt="Laminar Speed v4.7.2 — Free GPU Optical Flow & RSMB for Adobe After Effects (Windows & macOS)" width="100%" />
+    <img src="assets/hero-banner.png" alt="Laminar Speed V5 (v5.0.2) — Free GPU Optical Flow, Cadence AI v5 & RSMB for Adobe After Effects (Windows & macOS)" width="100%" />
   </a>
 
   <br /><br />
@@ -17,9 +17,9 @@
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20macOS%20Universal-64748B?style=for-the-badge&labelColor=111110" alt="Windows 10/11 and macOS Universal" />
 
   <h3>
-    <a href="https://github.com/Yozang/laminar-speed/releases/download/v4.7.2/Laminar_Speed_v4.7.2_Setup.exe">Windows v4.7.2 (.exe · 13.98 MB)</a>
+    <a href="https://github.com/Yozang/laminar-speed/releases/download/v5.0.2/Laminar_Speed_v5.0.2_Setup.exe">Windows v5.0.2 (.exe · 23.38 MB)</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
-    <a href="https://github.com/Yozang/laminar-speed/releases/download/v4.7.2/Laminar_Speed_v4.7.2_macOS_Universal.dmg">macOS v4.7.2 (.dmg · 12.38 MB · NEW)</a>
+    <a href="https://github.com/Yozang/laminar-speed/releases/download/v5.0.2/Laminar_Speed_v5.0.2_macOS_Universal.dmg">macOS v5.0.2 (.dmg · 13.71 MB)</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
     <a href="https://www.youtube.com/watch?v=wdWXKLdQXRM">Watch Official Tutorial (YouTube)</a>
     &nbsp;&nbsp;|&nbsp;&nbsp;
@@ -29,15 +29,16 @@
 
 ---
 
-**Laminar Speed v4.7.2** is a **100% free** native GPU optical-flow slow-motion and directional motion-blur (RSMB) plugin for **Adobe After Effects (CC 2020–2027)** on **Windows 10/11 (64-bit)** and **macOS 12+ Universal (Apple Silicon M1–M4 & Intel)**.
+**Laminar Speed V5 (`v5.0.2`)** is a **100% free** native GPU optical-flow slow-motion, **Cadence AI v5** freeze-frame dedupe, and directional motion-blur (RSMB) plugin for **Adobe After Effects (CC 2020–2027)** on **Windows 10/11 (64-bit)** and **macOS 12+ Universal (Apple Silicon M1–M4 & Intel)**.
 
-Built on a fused **DirectML FP16 (Windows)** and **Apple Metal / MPSGraph FP16 (macOS)** v11.26 optical-flow pipeline, it renders **4–5x faster than Twixtor** and **2–3x faster than SpeedX**, runs locally on **NVIDIA RTX/GTX, AMD Radeon RX, Intel Arc, and Apple Silicon / Intel Macs**, and ships as self-contained one-click installers (`.exe` & `.dmg`) with zero watermarks, zero subscriptions, and zero license keys.
+Built on a fused **DirectML FP16 (Windows)** and **Apple Metal / MPSGraph FP16 (macOS)** Tensor AI v11.26 pipeline, it renders **4–5× faster than Twixtor** and **2–3× faster than SpeedX**, runs locally on **NVIDIA RTX/GTX, AMD Radeon RX / Vega iGPU, Intel Arc, and Apple Silicon / Intel Macs**, and ships as self-contained one-click installers (`.exe` & `.dmg`) with zero watermarks, zero subscriptions, and zero license keys.
 
-### What's New in v4.7.2
-- **Native macOS Universal Release (`arm64` + `x86_64`):** Built on Apple Metal & MPSGraph FP16 with full parity to the Windows DirectML v11.26 engine, native `.dmg` installer, and native macOS More Plugins hub with built-in Diagnostic Logs viewer.
-- **3-Slot Multi-Resolution GPU Session LRU Cache (Windows & macOS):** Keeps up to 3 active inference resolutions hot simultaneously on GPU so switching between main composition, Quarter/Half preview scales, and AE 64×64 effect thumbnails takes 0 ms with zero graph recompilation stalls.
-- **Cross-Platform Project Interoperability:** Shared model weights (`laminar_v11.26_fp16.bin`) and identical AE match name (`LAMINAR_FLOW_V1`) across Windows and macOS.
-- Includes all v4.7.1 / v4.7 / v4.6 updates (rebuilt Speed % velocity curve integration, AE 2024–2025 startup scan fix, offset/negative-timecode precomps incl. `uwu2x Pro`, non-AVX2 CPU support, and SmartFX stability).
+### What's New in V5 (`v5.0.2`)
+- **Cadence AI v5 (Next-Gen Anime & Cartoon Dedupe):** Delivers **3.5× fewer errors** than v4 (**93.3% F1**, **97.0% ±1f F1**, **95.1% accuracy**), captures subtle eye/lip/hair motion, ignores particles & camera pans, and eliminates timeline jitter (`Cadence AI v4` remains selectable for comparison).
+- **Zero Stop-Frames & Clean Auto Scene-Cut Guard:** Eliminates 2–3 frame freeze holds and cross-cut warping across hard cuts on full-frame, `1:1` square, `9:16` TikTok/Shorts, `2.39:1` cinemascope, and `4:3` pillarbox comps across all modes.
+- **One-Click Smart Presets:** Instant workflow presets (`Real-Life Footage`, `Anime Dedupe`, `Anime Dedupe & Scene-Cut`, `Real-Life & Scene-Cut`) that automatically precompose, configure settings, and open Time Remap keyframes in a single Undo step while preserving RSMB and Blending Modes.
+- **Up to 25% Faster GPU Rendering & Broad Hardware Support:** Dedicated optimizations for **AMD Vega 8 / iGPUs** and **Intel Arc**, bundled official **Microsoft DirectML 1.15.4** runtime for rock-solid **Windows 10 + AE 2019–2027** compatibility (incl. GTX 10-series), plus 3-slot Multi-Resolution GPU Session LRU caching on Windows & macOS.
+- **Built-in Update Notifier & Stability Fixes:** Subtle in-plugin `Update` badge (opens browser manually, zero auto-downloads), fixed `EffectMain returned error: Generic (1)` over empty Adjustment Layer gaps, and fixed duplicate After Effects entries on localized Windows systems.
 
 > **Direct GitHub Download — No Account Required:** Grab the installer straight from [GitHub Releases](https://github.com/Yozang/laminar-speed/releases/latest). Free for personal, YouTube, client, and commercial projects (see [LICENSE](LICENSE)).
 
@@ -55,10 +56,10 @@ Built on a fused **DirectML FP16 (Windows)** and **Apple Metal / MPSGraph FP16 (
   <img src="assets/compare-racing.webp" alt="Original 1x Speed vs Laminar Speed Slow-Motion Track Racing" width="100%" />
 </p>
 
-### 3. Fast Motion / Lineart — Twixtor ($329) vs Laminar Speed v4.7.2 (Free)
+### 3. Fast Motion / Lineart — Twixtor ($329) vs Laminar Speed V5 (Free)
 Notice the edge preservation around fast-moving contours and collar lines without classic pixel-block smearing:
 <p align="center">
-  <img src="assets/compare-anime.webp" alt="Twixtor vs Laminar Speed v4.7.2 Frame Comparison" width="100%" />
+  <img src="assets/compare-anime.webp" alt="Twixtor vs Laminar Speed V5 Frame Comparison" width="100%" />
 </p>
 
 *Want to scrub frame-by-frame at `0.25x` with a draggable split curtain? Try the [live 60fps comparison player on laminarfx.com](https://laminarfx.com/speed#benchmarks).*
@@ -67,41 +68,43 @@ Notice the edge preservation around fast-moving contours and collar lines withou
 
 ## Benchmark & Feature Comparison
 
-| Feature | **Laminar Speed v4.7.2** | Twixtor | SpeedX |
+| Feature | **Laminar Speed V5 (`v5.0.2`)** | Twixtor | SpeedX |
 | :--- | :---: | :---: | :---: |
 | **Price** | **Free ($0 · Commercial OK)** | $329.95 *(Pro $595)* | $99.99 |
-| **Render Throughput (1080p / 4K)** | **4–5x faster vs Twixtor** | Baseline | 2–3x slower |
-| **Optical Flow Pipeline** | **DirectML & Apple Metal FP16 v11.26** | Classical Optical Flow | GPU Optical Flow |
-| **Multi-Res GPU Session Cache** | **3-Slot LRU Cache (0 ms switching)** | — | — |
+| **Render Throughput (1080p / 4K)** | **4–5× faster vs Twixtor** | Baseline | 2–3× slower |
+| **Optical Flow Pipeline** | **Tensor AI v11.26 (DirectML & Metal FP16)** | Classical Optical Flow | GPU Optical Flow |
+| **Anime Freeze-Frame Dedupe** | **Cadence AI v5 (93.3% F1 · 97.0% ±1f F1)** | Manual | Basic |
+| **One-Click Smart Presets** | **Auto-precomp + Time Remap (1 Undo)** | — | — |
 | **Built-in Directional RSMB** | **Included (single GPU pass)** | Separate ($109+) | Not included |
-| **Hard-Cut Detection** | **Automatic shot-cut guard** | Manual keyframing | Basic |
-| **Freeze-Frame Hold & 8x Slow-Mo** | **Included** | Warps on steep ramps | Supported |
-| **GPU & OS Support** | **Win (RTX · RX · Arc) & macOS (M1–M4 · Intel)** | CUDA / OpenCL / Metal | CUDA / DirectML |
+| **Auto Scene-Cut Guard** | **Zero stop-frames · all aspect ratios** | Manual keyframing | Basic |
+| **Multi-Res GPU Session Cache** | **3-Slot LRU Cache (0 ms switching)** | — | — |
+| **GPU & OS Support** | **Win (RTX · GTX · RX · Vega · Arc) & macOS (M1–M4 · Intel)** | CUDA / OpenCL / Metal | CUDA / DirectML |
 | **Watermarks / Subscriptions** | **None** | Paid license | Paid license |
-| **Installers** | **13.98 MB `.exe` & 12.38 MB Universal `.dmg`** | Separate suite | Manual setup |
+| **Installers** | **23.38 MB `.exe` & 13.71 MB Universal `.dmg`** | Separate suite | Manual setup |
 
 ---
 
 ## Core Capabilities
 
-- **DirectML & Apple Metal FP16 v11.26 Optical Flow** — Runs natively across NVIDIA, AMD Radeon RX, Intel Arc (Windows), and Apple Silicon M1–M4 / Intel Macs (macOS) with low VRAM overhead and sharp occlusion separation.
-- **3-Slot Multi-Resolution GPU Session Cache** — Keeps up to 3 inference resolutions hot simultaneously on GPU so switching between full comp, preview scales, and 64×64 AE effect thumbnails incurs 0 ms graph recompilation overhead.
+- **Tensor AI v11.26 (DirectML & Apple Metal FP16)** — Runs natively across NVIDIA RTX/GTX, AMD Radeon RX / Vega iGPU, Intel Arc (Windows), and Apple Silicon M1–M4 / Intel Macs (macOS) with bundled Microsoft DirectML 1.15.4 and low VRAM overhead.
+- **Cadence AI v5 Freeze-Frame Dedupe** — Automatically strips duplicated 2s/3s animation frames with **3.5× fewer errors** than v4 while preserving subtle eye, lip, and hair movement and ignoring foreground particles.
+- **One-Click Smart Presets** — Automatically wraps footage in a precomp, applies optimal Laminar Speed settings, and enables Time Remap keyframes in one Undo step.
+- **Auto Scene-Cut Guard** — Detects hard cuts across `16:9`, `1:1`, `9:16`, `2.39:1`, and `4:3` timelines with zero cross-cut warping and zero stop-frames around the cut.
 - **Built-in Directional RSMB Motion Blur** — Physically grounded shutter motion blur calculated directly from the same GPU flow vectors, eliminating the need for a separate $109 motion-blur pass.
-- **Automatic Hard-Cut Detection** — Resets optical flow cleanly across montage cuts so Shot A never morphs or ghosts into Shot B.
-- **Flexible Time Control** — Switch cleanly between **Speed % Time Stretch**, keyframed **Manual Source Frame** Graph Editor curves, and **Freeze-Frame Hold** for choppy 12fps/24fps edits.
-- **100% Local & Offline** — Zero cloud rendering, zero telemetry, zero background launcher daemons.
+- **3-Slot Multi-Resolution GPU Session Cache** — Keeps up to 3 inference resolutions hot simultaneously on GPU so switching between full comp, preview scales, and 64×64 AE effect thumbnails incurs 0 ms graph recompilation overhead.
+- **100% Local & Offline Rendering** — Zero cloud rendering, zero telemetry, zero background launcher daemons.
 
 ---
 
 ## Quick Install (30 Seconds)
 
 ### Windows (10 / 11 64-bit)
-1. **Download** [`Laminar_Speed_v4.7.2_Setup.exe`](https://github.com/Yozang/laminar-speed/releases/download/v4.7.2/Laminar_Speed_v4.7.2_Setup.exe) *(13.98 MB, direct download)*.
-2. **Run & Click Install** — The setup wizard automatically detects all installed **Adobe After Effects CC 2020–2027** folders and installs the `.aex` plugin + bundled DirectML runtime cleanly.
-3. **Apply in After Effects** — Open **Effects / Laminar Labs / Laminar Speed** on your footage layer inside a **60 fps** composition *(disable legacy Frame Blending on the layer)*.
+1. **Download** [`Laminar_Speed_v5.0.2_Setup.exe`](https://github.com/Yozang/laminar-speed/releases/download/v5.0.2/Laminar_Speed_v5.0.2_Setup.exe) *(23.38 MB, direct download with bundled DirectML 1.15.4)*.
+2. **Run & Click Install** — The setup wizard automatically detects all installed **Adobe After Effects CC 2020–2027** folders (across drives `C:–Z:` and Beta installs) and installs `Laminar_Speed.aex` + GPU runtimes cleanly.
+3. **Apply in After Effects** — Open **Effects / Laminar Labs / Laminar Speed** on your footage layer inside a **60 fps** composition *(or pick a one-click Smart Preset directly inside the effect)*.
 
 ### macOS (12+ · Apple Silicon M1–M4 & Intel)
-1. **Download** [`Laminar_Speed_v4.7.2_macOS_Universal.dmg`](https://github.com/Yozang/laminar-speed/releases/download/v4.7.2/Laminar_Speed_v4.7.2_macOS_Universal.dmg) *(12.38 MB, Universal arm64 + x86_64)*.
+1. **Download** [`Laminar_Speed_v5.0.2_macOS_Universal.dmg`](https://github.com/Yozang/laminar-speed/releases/download/v5.0.2/Laminar_Speed_v5.0.2_macOS_Universal.dmg) *(13.71 MB, Universal arm64 + x86_64)*.
 2. **Open & Install** — Open the `.dmg`, right-click the `.pkg` installer and select **Open** *(if Gatekeeper prompts on the unsigned free release, go to **System Settings → Privacy & Security → Open Anyway**)*.
 3. **Apply in After Effects** — Open **Effects / Laminar Labs / Laminar Speed**; Apple Metal / MPSGraph FP16 runs automatically with built-in Diagnostic Logs inside **More Plugins**.
 
@@ -111,18 +114,18 @@ Because Laminar Labs is an independent studio shipping free releases without EV/
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash .\Laminar_Speed_v4.7.2_Setup.exe -Algorithm SHA256
+Get-FileHash .\Laminar_Speed_v5.0.2_Setup.exe -Algorithm SHA256
 ```
 
 ```bash
 # macOS (Terminal)
-shasum -a 256 Laminar_Speed_v4.7.2_macOS_Universal.dmg
+shasum -a 256 Laminar_Speed_v5.0.2_macOS_Universal.dmg
 ```
 
 | Platform | File | Size | SHA-256 |
 | :--- | :--- | :---: | :--- |
-| **Windows x64** | `Laminar_Speed_v4.7.2_Setup.exe` | `14,656,024 bytes` (`13.98 MB`) | `0130123B7309FA3607D629D6A736CF64A23860CD787DC505CF8EB3DF9738D8EB` |
-| **macOS Universal** | `Laminar_Speed_v4.7.2_macOS_Universal.dmg` | `12,984,592 bytes` (`12.38 MB`) | `74C68FA78FBAA14B7B2A47BF5E7BFE3C6B21E1A4842AB7FC9988F6568C32E95D` |
+| **Windows x64** | `Laminar_Speed_v5.0.2_Setup.exe` | `24,520,004 bytes` (`23.38 MB`) | `A87EB3338AB622AAE97BDE711295F5C16C45E7CECC9CBBF6E4B025DC37A3E6CD` |
+| **macOS Universal** | `Laminar_Speed_v5.0.2_macOS_Universal.dmg` | `14,375,834 bytes` (`13.71 MB`) | `046BC1DD235A64359222E50507F0B9410FEACB2C2D9FE2AA9C8CFBDF6C52D395` |
 
 See [SECURITY.md](SECURITY.md) for full verification details.
 
@@ -130,19 +133,19 @@ See [SECURITY.md](SECURITY.md) for full verification details.
 
 ## System Requirements
 
-- **Windows:** Windows 10 / 11 (64-bit) with DirectX 12 GPU — **NVIDIA GTX/RTX** *(Studio Driver 550+)*, **AMD Radeon RX** *(Adrenalin 24.x+)*, or **Intel Arc**
+- **Windows:** Windows 10 (1903–22H2) / Windows 11 (64-bit) with DirectX 12 GPU — **NVIDIA GTX/RTX** *(Studio Driver 550+)*, **AMD Radeon RX / Vega iGPU** *(Adrenalin 24.x+)*, or **Intel Arc**
 - **macOS:** macOS 12 Monterey or later — **Apple Silicon (M1 / M2 / M3 / M4)** or **Intel Mac** with Metal GPU support
-- **Host:** Adobe After Effects CC 2020, 2021, 2022, 2023, 2024, 2025, 2026, or 2027
+- **Host:** Adobe After Effects CC 2020–2027 *(Windows bundled DirectML 1.15.4 also supports legacy AE CC 2019)*
 - **AE Setting:** `File / Project Settings / Video Rendering and Effects` set to **Mercury GPU Acceleration**
 
 ---
 
-## Testing & Feedback (Help Shape v4.8+)
+## Testing & Feedback (Help Shape Future Updates)
 
 We actively read every single report from After Effects editors testing Laminar Speed on real timelines. If you hit a GPU fallback, weird edge artifact, crash, or have a workflow request:
 
-- **[Report a Bug](https://github.com/Yozang/laminar-speed/issues/new?template=bug_report.md)** — Include your GPU model, After Effects version, clip resolution/FPS, and a screenshot if possible.
-- **[Request a Feature](https://github.com/Yozang/laminar-speed/issues/new?template=feature_request.md)** — Vote on Premiere Pro / DaVinci Resolve priority, new curve controls, or export presets.
+- **[Report a Bug](https://github.com/Yozang/laminar-speed/issues/new?template=bug_report.md)** — Include your GPU model, After Effects version, clip resolution/FPS, and your diagnostic log from **More Plugins → Logs**.
+- **[Request a Feature](https://github.com/Yozang/laminar-speed/issues/new?template=feature_request.md)** — Vote on Premiere Pro / DaVinci Resolve priority, new presets, or workflow tools.
 
 If Laminar Speed saved you time (or $329 on Twixtor), consider giving this repo a **Star** so more editors can discover it!
 
@@ -150,12 +153,10 @@ If Laminar Speed saved you time (or $329 on Twixtor), consider giving this repo 
 
 ## Roadmap
 
-- [x] **v4.4** — DirectML FP16 v11.26, built-in directional RSMB, Hard-Cut Detection, Freeze-Frame Hold, one-click installer (After Effects CC 2020–2027)
-- [x] **v4.6** — Fixed blank/white screen on offset & negative-timecode precomps (`uwu2x Pro` workflows), fixed crash on non-AVX2 CPUs, improved SmartFX frame-handling stability & diagnostic logging
-- [x] **v4.7** — Fixed startup crash on After Effects 2024–2025 during initial plugin scanning
-- [x] **v4.7.1** — Rebuilt Speed % (Time Stretch) mode with accurate keyframe & curve integration for smooth velocity edits (steep speed ramps, expressions, and split layers)
-- [x] **v4.7.2** — Native macOS Universal launch (Apple Silicon M1–M4 & Intel · Metal FP16), native macOS Diagnostic Logs viewer, and 3-slot Multi-Resolution GPU Session LRU Cache on both Windows & macOS
-- [ ] **v4.8** — Additional VRAM optimization for 4K 10-bit/16-bit timelines & expanded GPU telemetry HUD
+- [x] **v4.4 – v4.7.1** — DirectML FP16 v11.26, built-in directional RSMB, rebuilt Speed % velocity curve integration, AE 2024–2025 startup scan fix, offset/negative-timecode precomp fix, non-AVX2 CPU support
+- [x] **v4.7.2** — Native macOS Universal launch (Apple Silicon M1–M4 & Intel · Metal FP16), native macOS Diagnostic Logs viewer, and 3-slot Multi-Resolution GPU Session LRU Cache
+- [x] **V5 (`v5.0.0 – v5.0.2`)** — **Cadence AI v5** (3.5× fewer errors), One-Click Smart Presets, toggleable Auto Scene-Cut Guard with zero stop-frames across all aspect ratios, up to 25% faster GPU rendering (AMD Vega 8 / Intel Arc optimizations), bundled Microsoft DirectML 1.15.4 for Win10, and built-in Update notifier
+- [ ] **v5.1+** — Additional VRAM optimization for 4K 10-bit/16-bit timelines & expanded workflow tools
 - [ ] **Premiere Pro** — Native GPU plugin port
 - [ ] **DaVinci Resolve** — OFX GPU plugin port
 
