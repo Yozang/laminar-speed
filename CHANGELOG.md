@@ -4,6 +4,12 @@ All notable releases of **Laminar Speed** for Adobe After Effects (Windows 10/11
 
 ---
 
+## [v5.0.3] — 60 / 120 fps Anime & Cartoon Upscaling and Slow-Motion with Cadence AI v5
+- **60 / 120 fps Anime & Cartoon FPS Upscaling & Slow-Motion:** Added support for upscaling anime and cartoons to **60 fps / 120 fps** and creating smooth **60 / 120 fps slow-motion** edits with **Cadence AI v5** — clean freeze-frame dedupe with zero duplicate frames and zero timeline jitter across high-frame-rate compositions on both Windows and macOS.
+- **Installers:**
+  - Windows x64: `Laminar_Speed_v5.0.3_Setup.exe` (**23.40 MB**, `24,534,010 bytes`)
+  - macOS Universal: `Laminar_Speed_v5.0.3_macOS_Universal.dmg` (**13.73 MB**, `14,400,700 bytes`)
+
 ## [v5.0.2] — Zero Stop-Frames at Scene Cuts, Bundled DirectML 1.15.4 & Installer Fixes
 - **Zero Stop-Frames at Scene Cuts:** Eliminated 2–3 frame freeze holds right before and right after hard scene cuts across `Cadence AI v5`, `Cadence AI v4`, and `Off` modes — outgoing shots stay in smooth motion all the way to the cut and incoming shots begin moving immediately after the clean snap with zero cross-cut warping.
 - **Bundled Microsoft DirectML 1.15.4 (Windows):** Ships the official Microsoft-signed `DirectML.dll` v1.15.4 inside the Windows installer so Windows 10 (1903–22H2) and legacy After Effects CC 2019/2020 setups (including GTX 10-series GPUs) run the full Tensor AI v11.26 GPU engine instead of falling back to frame blending.

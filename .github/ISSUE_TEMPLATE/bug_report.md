@@ -6,7 +6,7 @@ labels: bug
 ---
 
 ### Environment
-- **Laminar Speed version:** v5.0.2
+- **Laminar Speed version:** v5.0.3
 - **Adobe After Effects version:** *(e.g. AE 2020 / 2024 / 2025 / 2026 / 2027)*
 - **OS:** *(e.g. Windows 11 24H2, Windows 10 22H2, or macOS 15 Sequoia)*
 - **GPU / Chip & Driver:** *(e.g. RTX 4070 / Driver 566.x, GTX 1050 Ti, RX 7800 XT, Vega 8, Intel Arc A770, or Apple M3 Pro)*
