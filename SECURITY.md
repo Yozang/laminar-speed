@@ -15,9 +15,9 @@ Before running an installer, you can verify its cryptographic SHA-256 hash:
 Get-FileHash .\Laminar_Speed_v5.0.3_Setup.exe -Algorithm SHA256
 ```
 
-**Expected SHA-256 for `Laminar_Speed_v5.0.3_Setup.exe` (`24,534,010 bytes` / `23.40 MB`):**
+**Expected SHA-256 for `Laminar_Speed_v5.0.3_Setup.exe` (`24,534,361 bytes` / `23.40 MB`):**
 ```text
-876C385D4467239AD0A2948FC6DE9864E32E7996A22E9B9A41A476790DF37A9C
+E76C85A8117E6B870E307D27635BF347E97A1B0A8C79980CA0F3A0514F04864C
 ```
 
 ### macOS (Terminal)
@@ -25,9 +25,9 @@ Get-FileHash .\Laminar_Speed_v5.0.3_Setup.exe -Algorithm SHA256
 shasum -a 256 Laminar_Speed_v5.0.3_macOS_Universal.dmg
 ```
 
-**Expected SHA-256 for `Laminar_Speed_v5.0.3_macOS_Universal.dmg` (`14,400,700 bytes` / `13.73 MB`):**
+**Expected SHA-256 for `Laminar_Speed_v5.0.3_macOS_Universal.dmg` (`14,401,150 bytes` / `13.73 MB`):**
 ```text
-60C4691F3B5D6258F4444C34FB6D41BDFB35CDD487BD2878D553F9D533401711
+B704C7FADFAEBE0528EDA2DEBF7BF3BC842AF469A8BA73A83D61D978F566C19C
 ```
 
 ## Windows SmartScreen & macOS Gatekeeper Notes
